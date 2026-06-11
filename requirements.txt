@@ -1,0 +1,5 @@
+# Dummy prototype only needs Streamlit.
+# The full version will additionally require:
+#   pywin32, python-pptx, pymupdf, lingua-language-detector,
+#   language-tool-python (+ Java), ollama, python-docx
+streamlit>=1.45
